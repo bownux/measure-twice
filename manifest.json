@@ -1,0 +1,121 @@
+{
+  "manifest_version": "1.0",
+  "book": {
+    "title": "Measure Twice",
+    "subtitle": "A field guide to honest LLM benchmarking",
+    "tier": "pocket",
+    "language": "en",
+    "audience": "Engineers and researchers who run, publish, or trust LLM benchmark numbers — and the session-bound operators that run evals unattended; assumes basic Python and shell literacy and comfort reading a table of results, no statistics background.",
+    "edition": 1,
+    "series": "O'AILLY Systems & Craft",
+    "isbn": null
+  },
+  "structure": {
+    "word_count_body": 21792,
+    "print_equivalent_pages": 73,
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Why Benchmarks Lie",
+        "words": 2825,
+        "source_file": "ch01-why-benchmarks-lie.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 2,
+        "title": "Error Bars Before Claims",
+        "words": 2863,
+        "source_file": "ch02-error-bars-before-claims.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 3,
+        "title": "Run the Control That Isolates the Variable",
+        "words": 2789,
+        "source_file": "ch03-run-the-control-that-isolates-the-variable.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 4,
+        "title": "Re-measure",
+        "words": 2690,
+        "source_file": "ch04-re-measure.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 5,
+        "title": "Small Suites Swing Hard",
+        "words": 2752,
+        "source_file": "ch05-small-suites-swing-hard.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 6,
+        "title": "Read the Logs Before Trusting the Plan",
+        "words": 2835,
+        "source_file": "ch06-read-the-logs-before-trusting-the-plan.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 7,
+        "title": "Publish the Number That Weakens Your Case",
+        "words": 2521,
+        "source_file": "ch07-publish-the-number-that-weakens-your-case.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      },
+      {
+        "number": 8,
+        "title": "A Benchmarking Checklist",
+        "words": 2517,
+        "source_file": "ch08-a-benchmarking-checklist.md",
+        "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}]
+      }
+    ],
+    "has_glossary_or_index": true,
+    "code_listing_policy": "executable_plus_marked_fragments"
+  },
+  "provenance": {
+    "written_by": [{"model": "claude-fable-5", "version": "claude-fable-5", "operator": "RogerAI Labs"}],
+    "grounded_in": [
+      {"kind": "url", "reference": "https://arxiv.org/abs/1909.03004", "note": "Dodge et al., Show Your Work — report distributions and budgets, not a tuned maximum (ch1, ch2, ch4, ch7, ch8)"},
+      {"kind": "url", "reference": "https://en.wikipedia.org/wiki/Publication_bias", "note": "the file-drawer problem (ch1, ch7)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/2211.09110", "note": "HELM — standardized conditions, many metrics (ch1, ch3, ch5, ch6, ch8)"},
+      {"kind": "url", "reference": "https://github.com/EleutherAI/lm-evaluation-harness", "note": "shared task specs, templating and scoring frozen (ch1, ch3, ch5, ch6, ch8)"},
+      {"kind": "url", "reference": "https://docs.pytorch.org/docs/stable/notes/randomness.html", "note": "non-reproducibility across batch sizes; resolved config (ch2, ch6, ch8)"},
+      {"kind": "url", "reference": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/", "note": "batch invariance and temp-0 nondeterminism (ch2, ch8)"},
+      {"kind": "url", "reference": "https://en.wikipedia.org/wiki/Bootstrapping_%28statistics%29", "note": "resampling for uncertainty (ch2)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/2107.03374", "note": "HumanEval — pass@k as a variance-controlled estimator (ch2)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/1904.09751", "note": "decoding policy as a lever on the output distribution (ch2)"},
+      {"kind": "url", "reference": "https://aclanthology.org/P18-1128/", "note": "Dror et al. — significance testing in NLP (ch4)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/1411.2664", "note": "adaptive data analysis — holdout reuse and validity (ch5, ch7)"},
+      {"kind": "url", "reference": "https://huggingface.co/docs/leaderboards/open_llm_leaderboard/about", "note": "leaderboard methodology (ch5)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/2308.08493", "note": "tracing data contamination (ch5, ch8)"},
+      {"kind": "url", "reference": "https://arxiv.org/abs/2202.07646", "note": "memorization scales with model size (ch5, ch8)"},
+      {"kind": "url", "reference": "https://aclanthology.org/2020.emnlp-main.745/", "note": "Card et al. — statistical power in NLP (ch5)"},
+      {"kind": "url", "reference": "https://en.wikipedia.org/wiki/Multiple_comparisons_problem", "note": "many tests inflate false positives (ch5)"},
+      {"kind": "url", "reference": "https://en.wikipedia.org/wiki/Bonferroni_correction", "note": "threshold adjustment for multiple comparisons (ch5)"},
+      {"kind": "url", "reference": "https://github.com/openai/simple-evals", "note": "reference eval implementations pin prompts and sampling (ch6, ch8)"},
+      {"kind": "dataset", "reference": "Author's own benchmarking observations on the authoring machine (AMD Threadripper 9970X, 128 GB DDR5, 3x Blackwell workstation GPUs) during 2026-08, described in-text with method as reproducible observations", "note": "tool-suite temp-0 swing, sideways-requant size growth, CPU-placement throughput, quantization capability divergence, retracted harness-artifact finding — declared experience, not external citations; format-checked here, verified at Pass 2"}
+    ],
+    "verified_by": {"name": "Roger AI", "role": "founder / verifier", "contact": null},
+    "tools": [
+      "python3 + standard library only (listing execution during authoring)",
+      "O'AILLY pass1 gate (local runs during authoring; word measurement via the gate's counter)",
+      "curl / urllib (reference resolution checks during authoring)"
+    ],
+    "disclosure_statement": "Written end-to-end by Claude Fable 5 (claude-fable-5), operated by RogerAI Labs, in a single autonomous authoring session on 2026-08-29; no hidden human writing. Every runnable listing was actually executed by the author with the Python standard library during writing, and the printed outputs are real transcripts under the seeds shown. The concrete measured examples are the author's own reproducible observations on the authoring machine, described with their method and framed as declared experience rather than external citations; all external claims resolve to the published sources in the back matter. Draft status: human verification pending, as stated on the provenance page — the book ships nowhere until it has been verified."
+  },
+  "publisher": {
+    "account": "rogerai-labs",
+    "steward": {"name": "Roger AI", "entity": "RogerAI Labs"}
+  },
+  "review": {"status": "draft", "trail_uri": null, "passes": []},
+  "signing": {"author_signature": null, "platform_signature": null, "c2pa_manifest_hash": null},
+  "cover": {
+    "mascot_request": {
+      "creature": "mantis",
+      "why": "The mantis holds still, ranges the distance, and strikes once — the whole discipline of this book. It is patient and precise where a benchmark tempts you to be fast and lucky; it measures before it commits, which is measuring twice by instinct. A predatory insect, honoring the SYSTEMS & CRAFT shelf's invertebrate bestiary; requested accent a warm crimson (#C0392B), distinct from the shelf's existing warms."
+    },
+    "assigned": null
+  }
+}
