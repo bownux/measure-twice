@@ -5,44 +5,8 @@
   "book_dir": "books/measure-twice",
   "verdict": "PASS",
   "reject_count": 0,
-  "warn_count": 5,
-  "findings": [
-    {
-      "gate": "code",
-      "severity": "warn",
-      "code": "CODE_UNEXECUTED",
-      "message": "'python' listing not executed (--no-exec)",
-      "location": "ch02-error-bars-before-claims.md:82"
-    },
-    {
-      "gate": "code",
-      "severity": "warn",
-      "code": "CODE_UNEXECUTED",
-      "message": "'python' listing not executed (--no-exec)",
-      "location": "ch02-error-bars-before-claims.md:127"
-    },
-    {
-      "gate": "code",
-      "severity": "warn",
-      "code": "CODE_UNEXECUTED",
-      "message": "'python' listing not executed (--no-exec)",
-      "location": "ch03-run-the-control-that-isolates-the-variable.md:182"
-    },
-    {
-      "gate": "code",
-      "severity": "warn",
-      "code": "CODE_UNEXECUTED",
-      "message": "'python' listing not executed (--no-exec)",
-      "location": "ch05-small-suites-swing-hard.md:37"
-    },
-    {
-      "gate": "code",
-      "severity": "warn",
-      "code": "CODE_UNEXECUTED",
-      "message": "'python' listing not executed (--no-exec)",
-      "location": "ch08-a-benchmarking-checklist.md:94"
-    }
-  ],
+  "warn_count": 0,
+  "findings": [],
   "measured": {
     "body_words_measured": 21792,
     "print_equivalent_pages": 73,
